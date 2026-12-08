@@ -1,35 +1,47 @@
 <h1 align="center">Olá, eu sou o Victor 👋</h1>
 
 <p align="center">
-  Desenvolvedor <b>.NET / C#</b> com foco em back-end, construindo também front-end em <b>React + TypeScript</b>,<br>
-  pipelines de dados em <b>Python</b> e, por paixão, jogos em <b>Unity</b>.<br>
-  📍 Espírito Santo, Brasil
+  Desenvolvedor <b>Full Stack Sênior</b> com 18 anos de experiência: <b>.NET / C#</b> no back-end,<br>
+  <b>Angular</b> e <b>React + TypeScript</b> no front-end, <b>SQL Server</b> e <b>IA aplicada</b> ao desenvolvimento.<br>
+  Pós-graduado em Arquitetura de Software (PUC Minas) · 📍 Vila Velha, ES · remoto
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/victorcastronogueira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://mix-app-eta.vercel.app"><img src="https://img.shields.io/badge/Demo-Spray-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo do Spray"></a>
+  <img src="https://img.shields.io/badge/Aberto_a_oportunidades-2EA44F?style=for-the-badge" alt="Aberto a oportunidades">
 </p>
+
+---
+
+## 💼 O que já entreguei
+
+- **Performance de dados:** relatórios que levavam mais de 20 minutos passaram a rodar em segundos, com modelagem de dados, otimização de SQL Server e cache Redis.
+- **Modernização de legado:** migração incremental de um sistema Delphi para .NET Core, com legado e sistema novo rodando em paralelo, sem parar a operação.
+- **Plataforma de integração:** back-end .NET de uma plataforma corporativa de logística construída desde o início, com jobs de integração e telemetria, front-end Angular/React e app React Native.
+- **Setor público:** sistemas da SEFAZ-ES (nota fiscal, contabilidade, crédito rural) e do TCE-ES.
+- **Time:** referência técnica e acompanhamento de estagiários e desenvolvedores juniores.
 
 ---
 
 ## 🛠️ Stack
 
-**Back-end:** C# · .NET 10 · ASP.NET Core · Node.js · REST / OpenAPI
-**Dados:** PostgreSQL (RLS, migrations versionadas) · Redis · DuckDB · Polars · Parquet
-**Front-end:** React · TypeScript · Vite · PWA
-**Infra e qualidade:** Docker / Compose · GitHub Actions · xUnit · Testcontainers · Linux (systemd)
-**Outros:** Python · Streamlit · scikit-learn · n8n · Unity 6
+**Back-end:** C# · .NET 10 / .NET Core · ASP.NET Core / MVC · Web API · Entity Framework · GraphQL · Node.js
+**Front-end:** Angular · React · TypeScript · Vite · PWA · React Native
+**Dados:** SQL Server · PostgreSQL (RLS) · Oracle · Redis · DuckDB · Polars
+**Infra e qualidade:** Docker · GitHub Actions · Azure DevOps · AWS · xUnit · Testcontainers · Clean Architecture · SOLID
+**IA aplicada:** engenharia de prompt · RAG · MCP · agentes · *tool calling* (Claude, OpenAI, Azure OpenAI)
+**Outros:** Python · n8n · Unity 6 · Delphi (legado)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,docker,react,ts,python,githubactions,linux,unity" alt="Tecnologias">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,react,ts,postgres,redis,docker,githubactions,azure,python,unity" alt="Tecnologias">
 </p>
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos pessoais em destaque
 
-> Os repositórios abaixo são privados no momento. Posso apresentar o código e a arquitetura em uma conversa técnica.
+> Meus projetos profissionais são de clientes e não podem ser publicados. Os projetos abaixo são próprios; o código está privado por enquanto, e apresento a arquitetura com prazer numa conversa técnica.
 
 ### 🧴 Spray — rede social de perfumes · [demo](https://mix-app-eta.vercel.app)
 **API:** .NET 10 em **monólito modular**: cada módulo (Identidade, Catálogo, Coleção, Social) é dono das próprias tabelas e conversa com os outros por interfaces ou eventos.
@@ -54,5 +66,5 @@ O código C# é dividido em assemblies e namespaces. Tem **sistema de save com m
 
 ## 📫 Contato
 
-Estou aberto a oportunidades como desenvolvedor **.NET / back-end** ou **full-stack**.
+Estou **disponível de imediato** para vagas de desenvolvedor **Full Stack** ou **back-end .NET** sênior, de preferência remotas.
 O melhor caminho é o [LinkedIn](https://www.linkedin.com/in/victorcastronogueira/).
